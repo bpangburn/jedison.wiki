@@ -26,15 +26,9 @@ Note that this is not bulletproof. Occasionally it is best to check all plugins/
 
 Next we want to run the Dependency Check Maven Plugin, which will output an html report, dependency-check-report.html, in ./jedison/target/
 
-In order to check the demo the latest SwingSet SNAPSHOT will need to be installed in the local Maven repository.
-```
-user@domain:~$ cd git/swingset/swingset
-user@domain:~/git/swingset/swingset$ mvn clean install -Prelease,java-9-plus
-user@domain:~/git/swingset/swingset$ cd..
-```
 Now from the parent jEDISON folder we can run the Dependency Check:
 ```
-user@domain:~/git/swingset$ mvn org.owasp:dependency-check-maven:check
+user@domain:~/git/jedison$ mvn org.owasp:dependency-check-maven:check
 ```
 _Note that if the command line interface (CLI) is showing an older version of the OWASP Dependency-Check an easy fix is to add the version number to the command:_
 `mvn org.owasp:dependency-check-maven:X.Y.Z:check`
