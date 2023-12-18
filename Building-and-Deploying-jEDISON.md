@@ -6,6 +6,12 @@ These instructions are based on the Building and Deploying SwingSet instructions
 
 jEDISON should work with Java 1.8 and later versions.
 
+# Maven Version
+
+To see what version of Maven you're running type `mvn -version`. 3.6.3 is the minimum version required, but may not work well with Java versions after Java 11.
+
+The following guide has instructions for installing/updating Maven for Debian-based Linux distributions. https://linuxize.com/post/how-to-install-apache-maven-on-debian-10/
+
 # Plugin and Dependency Checks
 
 Now we want to make sure that our Maven plugins and dependencies are up-to-date. Navigate to the top-level jEDISON folder and run the commands to check for newer plugins and dependencies:
